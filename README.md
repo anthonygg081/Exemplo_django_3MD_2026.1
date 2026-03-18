@@ -1,0 +1,1 @@
+# Exemplo_django_3MD_2026.1
